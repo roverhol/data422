@@ -1,5 +1,47 @@
 [
   {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "DATA 422: Advanced Data Science Methods and Ethics",
+    "section": "",
+    "text": "Start with the course schedule for the recommended path through the material.\nSee the syllabus for policies and grading.\nReadings and outlines will live under lectures.\nAssessments lists quizzes, projects, and stepping stones.\nTextbook and tools will be collected on resources.\n\nDownload this page as PDF"
+  },
+  {
+    "objectID": "index.html#quick-start",
+    "href": "index.html#quick-start",
+    "title": "DATA 422: Advanced Data Science Methods and Ethics",
+    "section": "",
+    "text": "Start with the course schedule for the recommended path through the material.\nSee the syllabus for policies and grading.\nReadings and outlines will live under lectures.\nAssessments lists quizzes, projects, and stepping stones.\nTextbook and tools will be collected on resources.\n\nDownload this page as PDF"
+  },
+  {
+    "objectID": "index.html#instructor",
+    "href": "index.html#instructor",
+    "title": "DATA 422: Advanced Data Science Methods and Ethics",
+    "section": "Instructor",
+    "text": "Instructor\nDr. Rosanna Overholser\nEmail: rho3@humboldt.edu\nOffice: BSS 334\nOffice hours: Wednesdays 12:30–2:30 p.m. in the Learning Center (first floor of the library); Thursdays 11:00–11:50 a.m. in BSS 334; or by appointment."
+  },
+  {
+    "objectID": "index.html#welcome",
+    "href": "index.html#welcome",
+    "title": "DATA 422: Advanced Data Science Methods and Ethics",
+    "section": "Welcome",
+    "text": "Welcome\nThis website hosts materials for DATA 422: Advanced Data Science Methods and Ethics (4 units) at Cal Poly Humboldt, Fall 2026.\nLecture: Monday, Wednesday, Friday, 11:00–11:50 a.m., NR 224 (DATA 422-10, Class Number 42778).\nLab: Tuesday, 11:00 a.m.–12:50 p.m., BSS 313 (DATA 422-11, Class Number 42779).\nProject 3 presentations are Friday, December 18, 10:20 a.m.–12:10 p.m., NR 224."
+  },
+  {
+    "objectID": "index.html#grading-snapshot",
+    "href": "index.html#grading-snapshot",
+    "title": "DATA 422: Advanced Data Science Methods and Ethics",
+    "section": "Grading snapshot",
+    "text": "Grading snapshot\n\n\n\nComponent\nWeight\n\n\n\n\nQuizzes\n40%\n\n\nProject 1\n20%\n\n\nProject 2\n20%\n\n\nProject 3\n20%\n\n\n\nDetails are on Assessments and the syllabus."
+  },
+  {
+    "objectID": "schedule.html",
+    "href": "schedule.html",
+    "title": "Schedule",
+    "section": "",
+    "text": "Lecture: Monday, Wednesday, Friday, 11:00–11:50 a.m., NR 224.\nLab: Tuesday, 11:00 a.m.–12:50 p.m., BSS 313.\nFall break is not a numbered week. Teaching weeks are 1–15. Week 16 is the final-exam slot only (no lecture / no lab).\nProjects: Project 1 (wildfire insurance) · Project 2 (energy competition) · Project 3 (Code of Conduct + Blind Expert-Witness Hearing).\n\n\n\nWeek\nMonday\nTuesday (lab — demo / practice, no points)\nWednesday\nFriday\n\n\n\n\n1\nAug 24Syllabus · Project 1 kickoff (fire insurance)\nAug 25Lab 1: §1.3 logistic, sklearn/statsmodels, Sequential\nAug 26Wildfire contract; Model 1 target; Ch 1: loss, gradients, training loop\nAug 28Ch 2: tokens, embeddings, likelihood\n\n\n2\nAug 31Ch 3: RNNs\nSep 1Lab 2: MLP + Ch. 2 tokens / perplexity\nSep 2Ch 4: attention, Transformers\nSep 4CNN appendix: conv, U-Net, wildfire representations\n\n\n3\nSep 7Labor Day — no class\nSep 8Lab 3: transfer, attributions, evidence packets, LoRA smoke\nSep 9Ch 5: pretraining and adaptation · Project 1 stone: packets\nSep 11Ch 5: SFT, LoRA, hallucination\n\n\n4\nSep 14Calibration, thresholds, abstention\nSep 15Lab 4: template vs base vs LoRA\nSep 16When does an LLM beat a template? · Project 1 stone: faithfulness\nSep 18Ch 6 start: open models, disagreement\n\n\n5\nSep 21Federated vs local vs centralized\nSep 22Lab 5: federation and privacy layers\nSep 23Ch 6 systems and/or Project 1 work\nSep 25Model-risk committee · Project 1 stone: Fed + threat model\n\n\n6\nSep 28Project 1 work / revision clinic (no new book topic)\nSep 29Lab 6: Project 1 polish — choose path A–D; integrate\nSep 30Project 1 work (paths / report; not AutoML)\nOct 2Project 1 checkpoint (package what you have — not portfolio close)\n\n\n7\nOct 5Multivariate: Hotelling (T^2), multivariate normal\nOct 6Lab: work on report generators\nOct 7PCA vs MDS vs embeddings\nOct 9Multivariate (t) / review\n\n\n8\nOct 12Big data: hardware and profiling\nOct 13Lab: finalize Project 1 (fire insurance) plan — choose stages/paths (PreFinal)\nOct 14Memory, dtypes, crash modes\nOct 16Cloud / storage vocabulary\n\n\n9\nOct 19Pandas vs Polars at scale\nOct 20Lab 9: 100GB six shared tasks\nOct 21Wildfire / buildings profiling\nOct 23In-class worksheet\n\n\n10\nOct 26Spark: session, plans, NRP/containers\nOct 27Lab 10: Spark decision-tree Colab\nOct 28Spark SQL and ML pipeline pieces\nOct 30Project 2 intro\n\n\n11\nNov 2AutoML methods\nNov 3Lab: AutoML harder / Stage 2\nNov 4GBDT, ARIMA, ensembles\nNov 6Certificates / jobs (short); ethics preview\n\n\n12\nNov 9Ethics 1: The Data Scientist as AdvocateSpence Ch. 1–2; defective rebar; intro to seven-step argument\nNov 10Lab: Project 2 work\nNov 11Veterans Day — no class\nNov 13Cancelled — no class\n\n\n13\nNov 16Ethics 2: Transparency and ReproducibilitySpence Ch. 4; Google Flu Trends; FAIR; NASA open science\nNov 17Lab: Project 2 work\nNov 18Ethics 3: Listening and Epistemic HumilitySpence Ch. 5; gluten story; Analyst Next Door; Ioannidis; Belmont\nNov 20Ethics 4: Power and Algorithmic AccountabilitySpence Ch. 3; RoboDebt; income-averaging\n\n\n—\nNov 23Fall break — no class\nNov 24Fall break — no class\nNov 25Fall break — no class\nNov 27Fall break — no class\n\n\n14\nNov 30Ethics 5: Professional CourageSpence Ch. 15; Horizon; Dismissed Digital-Twin exercise\nDec 1Lab: assemble Project 1 planned components; compare insurance-company portfolio values\nDec 2Ethics 6: Restorative Ethics and ReformSpence Ch. 16; RoboDebt/Horizon follow-up; J&J baby powder+ Project 3 start: assign pro / against / jury; distribute blind evidence packet\nDec 4Ethics 7: Privacy, Surveillance, and ConsentSpence Ch. 6; remote proctoring; Canvas / learning analytics~35–40 min team collaboration on evidence packetProject 2 energy-competition model due (Canvas)\n\n\n15\nDec 7Ethics 8: AI, Assessment, and AudienceSpence Ch. 8–9; ALEKS; AI-assisted coursework; arguments for different audiences\nDec 8Lab: each student presents Project 2 energy model (&lt;10 min); announce energy-competition winner\nDec 9Ethics 9: Algorithmic FairnessReview Spence Ch. 8; subgroup confusion matrices; draft Code of Conduct asynchronously (ratify at final)\nDec 11Before class: Team A & B seven-step arguments dueIn class: Ethics 10: Final Advocacy WorkshopSpence Ch. 10 (selected); jury receives briefs, preliminary review and questionsLast class\n\n\n\n\n\n\nWeek\nFinal exam slot only (no lecture / no lab)\n\n\n\n\n16\nFriday, December 18, 10:20 a.m.–12:10 p.m., NR 224 — Project 3: ratify DATA 422 Code of Conduct + Blind Expert-Witness Hearing (jury decision due before 10:20 a.m.)\n\n\n\n\nArc\n\nWeeks 1–6: Hundred-Page LM Book + Project 1 (some lecture days are project work only).\nWeek 7: Multivariate statistics.\nWeeks 8–11: Big data + Project 2 (Project 1 PreFinal plan sits in week 8 lab).\nWeeks 12–15: Ten ethics sessions + Project 3 kickoff and argument work (labs Nov 10 and Nov 17 are Project 2 work time).\nWeek 16: Final hearing only.\n\n\n\n\n\n\n\nReuseCreative Commons Attribution-NonCommercial 4.0 International(View License)"
+  },
+  {
     "objectID": "syllabus.html",
     "href": "syllabus.html",
     "title": "Course Syllabus",
@@ -98,256 +140,11 @@
     "text": "Learning outcomes\n\nProgram / student learning outcomes (summary)\nStudents will demonstrate computational skills to extract and visualize data; statistical knowledge to build models and ensure valid analysis; contemporary data-oriented skills with ethical considerations; and effective communication for diverse audiences.\n\n\nCourse learning outcomes\nUpon successfully completing this course, you will be able to apply advanced data science methods and ethical reasoning in practical case studies spanning privacy, multivariate statistics, big data / cloud computing, and deep learning."
   },
   {
-    "objectID": "stepping-stones/project-1-week-01.html",
-    "href": "stepping-stones/project-1-week-01.html",
-    "title": "Project 1 — Week 1 stepping stone",
-    "section": "",
-    "text": "Download this page as PDF\nDue: Wednesday, September 2, 11:59 p.m.\nCounts toward: Project 1 (not a lab grade)\nLab 1 practice questions are ungraded. This checkpoint is the start of the wildfire risk model."
-  },
-  {
-    "objectID": "stepping-stones/project-1-week-01.html#target-contract-one-paragraph",
-    "href": "stepping-stones/project-1-week-01.html#target-contract-one-paragraph",
-    "title": "Project 1 — Week 1 stepping stone",
-    "section": "1. Target contract (one paragraph)",
-    "text": "1. Target contract (one paragraph)\nIn your own words, state:\n\nthe unit (one de-identified structure / DINS inspection);\nthe label serious_damage (Major or Destroyed = 1; No Damage, Affected, Minor = 0);\nthe conditioning: the structure was inspected in or near a wildfire perimeter;\nwhat this number is not (not annual household risk, not a premium, not a coverage decision)."
-  },
-  {
-    "objectID": "stepping-stones/project-1-week-01.html#privacy-and-leakage-short-list",
-    "href": "stepping-stones/project-1-week-01.html#privacy-and-leakage-short-list",
-    "title": "Project 1 — Week 1 stepping stone",
-    "section": "2. Privacy and leakage (short list)",
-    "text": "2. Privacy and leakage (short list)\nConfirm the released table has no street address, APN, or lat/lon.\nName two fields you would not treat as pre-fire features if they appeared (examples: defensive actions taken during the fire, counts of burned cars). Say why."
-  },
-  {
-    "objectID": "stepping-stones/project-1-week-01.html#pytorch-logistic-baseline",
-    "href": "stepping-stones/project-1-week-01.html#pytorch-logistic-baseline",
-    "title": "Project 1 — Week 1 stepping stone",
-    "section": "3. PyTorch logistic baseline",
-    "text": "3. PyTorch logistic baseline\nFit logistic regression in PyTorch. Lab 1 used the book’s Sequential + Sigmoid + BCELoss on a toy example. This stone uses the numerically stabler wrapper: one linear layer, logits, BCEWithLogitsLoss (same \\(\\hat y = \\sigma(z)\\)).\nUse the instructor table and the supplied split column. Fit on train. Report on validation (leave test alone).\nimport torch\nfrom torch import nn\n\nmodel = nn.Linear(n_features, 1)          # z = Wx + b\ncriterion = nn.BCEWithLogitsLoss()\noptimizer = torch.optim.AdamW(model.parameters(), lr=3e-3)\n\noptimizer.zero_grad()\nlogits = model(x).squeeze(-1)             # (B,)\nloss = criterion(logits, y)               # y in {0, 1}\nloss.backward()\noptimizer.step()\nDo not use sklearn.linear_model.LogisticRegression for this stone. DATA 322 already did the closed-form / sklearn version; here the point is the training loop you will reuse for the MLP.\nReport:\n\ntraining-set prevalence of serious_damage;\nvalidation loss, and either ROC-AUC or Brier score;\na confusion table at one probability threshold you chose;\none sentence on why that threshold is a decision, not a property of \\(z\\)."
-  },
-  {
-    "objectID": "stepping-stones/project-1-week-01.html#one-training-loop-check",
-    "href": "stepping-stones/project-1-week-01.html#one-training-loop-check",
-    "title": "Project 1 — Week 1 stepping stone",
-    "section": "4. One training-loop check",
-    "text": "4. One training-loop check\nPaste a few lines showing zero_grad → forward → loss.backward() → optimizer.step(), and state which of those produces \\(\\nabla_{\\mathbf{w}}\\mathcal{L}\\)."
-  },
-  {
-    "objectID": "stepping-stones/project-1-stone-01.html",
-    "href": "stepping-stones/project-1-stone-01.html",
-    "title": "Project 1 — Stepping stone 1",
-    "section": "",
-    "text": "Download this page as PDF\nDue: Wednesday, September 9, 11:59 p.m.\nCounts toward: Project 1 (not a lab grade)\nData: properties_modeling_v4.csv\nColumn dictionary: Data card\nStarter notebook: starter_01.ipynb"
-  },
-  {
-    "objectID": "stepping-stones/project-1-stone-01.html#a1.-baseline-damage-rates",
-    "href": "stepping-stones/project-1-stone-01.html#a1.-baseline-damage-rates",
-    "title": "Project 1 — Stepping stone 1",
-    "section": "A1. Baseline damage rates",
-    "text": "A1. Baseline damage rates\nUsing the full table, compute a table of counts and proportions for damage_category (all five levels)."
-  },
-  {
-    "objectID": "stepping-stones/project-1-stone-01.html#a2.-univariate-feature-scan",
-    "href": "stepping-stones/project-1-stone-01.html#a2.-univariate-feature-scan",
-    "title": "Project 1 — Stepping stone 1",
-    "section": "A2. Univariate feature scan",
-    "text": "A2. Univariate feature scan\nFor every candidate feature column (all columns except identifiers, split, and the four outcome columns — see data card):\n\ntype (numeric vs categorical);\nmissingness count and %;\nfor numeric: mean, std, min, max (on train);\nfor categorical: number of levels and top 5 levels (on train).\n\nPresent as a compact table printed out in your notebook."
-  },
-  {
-    "objectID": "stepping-stones/project-1-stone-01.html#a3.-choose-three-features-for-deep-dive",
-    "href": "stepping-stones/project-1-stone-01.html#a3.-choose-three-features-for-deep-dive",
-    "title": "Project 1 — Stepping stone 1",
-    "section": "A3. Choose three features for deep dive",
-    "text": "A3. Choose three features for deep dive\nPick three features you might use in a model (mix of \\(s\\), \\(x\\), \\(H\\), or \\(\\mathcal{F}\\) if possible). For each:\n\nOriginal source — one paragraph with a link to the primary data documentation (start from the data card source table; follow through to DINS field definitions, FRAP FHSZ, WRC, or CAL FIRE perimeters as appropriate).\nMissingness — who is missing? Is missingness associated with serious_damage or damage_category?\nBivariate relationship — plots or tables vs damage_category and vs serious_damage (e.g. boxplots, grouped bar charts as appropriate)."
-  },
-  {
-    "objectID": "stepping-stones/project-1-stone-01.html#b1.-problem-and-label",
-    "href": "stepping-stones/project-1-stone-01.html#b1.-problem-and-label",
-    "title": "Project 1 — Stepping stone 1",
-    "section": "B1. Problem and label",
-    "text": "B1. Problem and label\nRestate the problem your model will solve, including the unit, class label, and feature summary."
-  },
-  {
-    "objectID": "stepping-stones/project-1-stone-01.html#b2.-model-choice",
-    "href": "stepping-stones/project-1-stone-01.html#b2.-model-choice",
-    "title": "Project 1 — Stepping stone 1",
-    "section": "B2. Model choice",
-    "text": "B2. Model choice\nChoose one simple model you can train, for example:\n\nlogistic regression;\na tree-based model;\na method from DATA 322;\nanother method you can justify.\n\nState input features (subset of columns), how you encode categoricals, and how you handle missing values (rules fit on train only)."
-  },
-  {
-    "objectID": "stepping-stones/project-1-stone-01.html#b3.-loss-and-metric",
-    "href": "stepping-stones/project-1-stone-01.html#b3.-loss-and-metric",
-    "title": "Project 1 — Stepping stone 1",
-    "section": "B3. Loss and metric",
-    "text": "B3. Loss and metric\n\nLoss for training (e.g. BCEWithLogitsLoss for binary serious_damage).\nChoose a metric for model comparison on selection (e.g. Brier score, ROC-AUC, accuracy)."
-  },
-  {
-    "objectID": "stepping-stones/project-1-stone-01.html#b4.-train-and-evaluate",
-    "href": "stepping-stones/project-1-stone-01.html#b4.-train-and-evaluate",
-    "title": "Project 1 — Stepping stone 1",
-    "section": "B4. Train and evaluate",
-    "text": "B4. Train and evaluate\n\nFit on train only.\nReport training loss curve or final training metric.\nEvaluate on selection — report your primary metric."
-  },
-  {
-    "objectID": "resources.html",
-    "href": "resources.html",
-    "title": "",
-    "section": "",
-    "text": "Code\n\n\n\n\n\nTextbook and readings\n\nAndriy Burkov, The Hundred-Page Language Models Book (free online). Chapters are assigned on the schedule.\nSelected Karpathy Zero-to-Hero clips in weeks 1–2 (tiny autograd / makemore / GPT).\n\n\n\nComputing — Google Colab\nLabs run in Google Colab with your Cal Poly Humboldt Google account. Colab already has PyTorch.\nEach lab page has an Open in Colab badge and the .ipynb file. Notebooks are copied to the public course GitHub repo when the site is published so Colab can load them (the private source repo is not accessible to Colab).\n\n\n\n\n\n\nReuseCreative Commons Attribution-NonCommercial 4.0 International(View License)"
-  },
-  {
-    "objectID": "quizzes.html",
-    "href": "quizzes.html",
-    "title": "Quizzes",
-    "section": "",
-    "text": "Friday quizzes are 40% of the course (15 points each). They are on paper, in class, in the first 10 minutes of Friday lecture (11:00–11:10 a.m.).\nEach scored quiz is a short subset of that week’s study bank. Work the whole bank. Quiz items can come from the lab as well as lecture and the book or other assigned reading.\nThis Friday (Aug 28) is participation, not correctness.\n\n\n\nQuiz\nDate\nStudy bank\nCovers\n\n\n\n\n1\nFri Aug 28\nQuiz 1 prep\nCh. 1 + Lab 1\n\n\n\n\n\n\n\n\nReuseCreative Commons Attribution-NonCommercial 4.0 International(View License)"
-  },
-  {
-    "objectID": "projects/project-2.html",
-    "href": "projects/project-2.html",
-    "title": "Project 2: Energy prosumption competition",
-    "section": "",
-    "text": "Download this page as PDF\nWeight: 20% of the course.\nPredict daily total consumption and daily total production for Estonian energy prosumers (sites that both draw from and feed the grid). The class runs a competition on a held-out block for pride (and a mug); your grade is based on stage work, the model you submit, and a short presentation — not leaderboard place alone.\nDataset: a modified version of Kaggle’s Enefit – Predict Energy Behavior of Prosumers (daily totals; class-held-out timeline; some fields differ so the test set cannot be scraped from Kaggle). Files live on the shared Drive folder announced in Canvas.\n\nWhat you practice\n\nExploring a multi-table energy dataset with attention to file size vs available RAM\nChoosing among pandas, polars, and Spark for early investigation\nBuilding leakage-aware features for next-day forecasts\nTraining tabular ML pipelines (including AutoML) and ensembling\nEvaluating with time-aware validation and MAE\n\n\n\nStages and deliverables\n\n\n\n\n\n\n\n\n\nStage\nWhen (approx.)\nFocus\nDeliverable\n\n\n\n\n1 — Explore + baselines\nWeeks 10–11\nSizes, RAM, summaries, graphs; required weather aggregates; mean / median / last-value baselines\nNotebook: profiling notes + weather aggregates + baseline MAE\n\n\n2 — Spark / AutoML pipelines\nWeeks 10–11\nSpark ML pipelines + AutoML-style model search\nNotebook: pipeline + validation scores\n\n\n3 — Ensembles\nWeek 11+\nEnsembles guided by common competition archetypes (e.g. trees ⊕ sequence models)\nNotebook: blend / ensemble and validation\n\n\nCompetition model\nFri Dec 4 (week 14)\nBest model for the class competition\nCanvas submission (checkpoint / zip pack as announced)\n\n\nPresentation\nTue Dec 8 (week 15 lab)\nProcess, features, validation, next steps\n&lt;10 min talk per student; competition winner announced in lab\n\n\n\nYou may discuss ideas with classmates and read public Kaggle write-ups for the original Enefit competition. Each student turns in their own notebooks and their own competition model.\n\n\nPrediction task\nFor each (prediction_unit_id, data_block_id), predict:\n\ntotal_consumption (MWh)\ntotal_production (MWh)\n\nusing only information available by last_available_data_block_id. Test units may be seen or unseen in training — your pipeline should handle both.\n\n\nSchedule pointers\nBig-data weeks (profiling, Polars/pandas at scale, Spark, AutoML) feed this project. See the schedule and Assessments. Starter / stage notebooks are posted in Canvas and linked from lecture when that week opens.\n\n\n\n\n\n\nReuseCreative Commons Attribution-NonCommercial 4.0 International(View License)"
-  },
-  {
-    "objectID": "license.html",
-    "href": "license.html",
-    "title": "License",
-    "section": "",
-    "text": "Unless otherwise noted, all materials on this website are licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.\n\n\nYou are free to:\n\nShare — copy and redistribute the material in any medium or format\nAdapt — remix, transform, and build upon the material\n\nUnder the following terms:\n\nAttribution — You must give appropriate credit to Dr. Rosanna Overholser, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.\nNonCommercial — You may not use the material for commercial purposes.\n\nNo additional restrictions — You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.\n\n\n\nWhen using or adapting these materials, please provide attribution in the following format:\n\nThis work is based on materials by Dr. Rosanna Overholser for DATA 422: Advanced Data Science Methods and Ethics, licensed under CC BY-NC 4.0.\n\n\n\n\nThe page-banner photograph, Best of Humboldt, is by Cal Poly Humboldt on Flickr and is all rights reserved. It is not covered by the CC BY-NC license for these course materials.\n\n\n\nRemixed materials will be noted with their original source and license. When remixing these materials, you must comply with both this license and the original source license.\n\n\n\nIf you have questions about using these materials or need clarification on the license terms, please contact Dr. Rosanna Overholser at rho3@humboldt.edu."
-  },
-  {
-    "objectID": "license.html#creative-commons-attribution-noncommercial-4.0-international-cc-by-nc-4.0",
-    "href": "license.html#creative-commons-attribution-noncommercial-4.0-international-cc-by-nc-4.0",
-    "title": "License",
-    "section": "",
-    "text": "Unless otherwise noted, all materials on this website are licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.\n\n\nYou are free to:\n\nShare — copy and redistribute the material in any medium or format\nAdapt — remix, transform, and build upon the material\n\nUnder the following terms:\n\nAttribution — You must give appropriate credit to Dr. Rosanna Overholser, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.\nNonCommercial — You may not use the material for commercial purposes.\n\nNo additional restrictions — You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.\n\n\n\nWhen using or adapting these materials, please provide attribution in the following format:\n\nThis work is based on materials by Dr. Rosanna Overholser for DATA 422: Advanced Data Science Methods and Ethics, licensed under CC BY-NC 4.0.\n\n\n\n\nThe page-banner photograph, Best of Humboldt, is by Cal Poly Humboldt on Flickr and is all rights reserved. It is not covered by the CC BY-NC license for these course materials.\n\n\n\nRemixed materials will be noted with their original source and license. When remixing these materials, you must comply with both this license and the original source license.\n\n\n\nIf you have questions about using these materials or need clarification on the license terms, please contact Dr. Rosanna Overholser at rho3@humboldt.edu."
-  },
-  {
-    "objectID": "labs/lab-05.html",
-    "href": "labs/lab-05.html",
-    "title": "Lab 5",
-    "section": "",
-    "text": "Download this page as PDF\nUngraded. Local vs pooled vs FedAvg. Paper Quiz 4 (Fri Sep 25) plus the in-class model-risk committee.\n\nOpen in Colab\n\n\n\nOpen In Colab\n\n\nNotebook: lab-05.ipynb. CPU. The notebook is a simulation; all tensors already live in one Colab, so it is not a privacy guarantee.\n\n\nProject (separate)\nWeek 5 stone: client table, three training stories, threat sketch.\n\n\n\n\n\n\nReuseCreative Commons Attribution-NonCommercial 4.0 International(View License)"
-  },
-  {
-    "objectID": "labs/lab-03.html",
-    "href": "labs/lab-03.html",
-    "title": "Lab 3",
-    "section": "",
-    "text": "Download this page as PDF\nUngraded. Attributions, evidence packets, LoRA as \\(W' = W+BA\\). Paper Quiz 3 is Fri Sep 18 (this lab + Lab 4 + Ch. 4 + CNN appendix).\n\nOpen in Colab\n\n\n\nOpen In Colab\n\n\nNotebook: lab-03.ipynb. CPU. Toy tensors — your Project 1 IG uses the wildfire MLP.\n\n\nProject (separate)\nWeek 3 stepping stone (draft until posted): packets from your Model 1.\n\n\n\n\n\n\nReuseCreative Commons Attribution-NonCommercial 4.0 International(View License)"
-  },
-  {
-    "objectID": "labs/lab-01.html",
-    "href": "labs/lab-01.html",
-    "title": "Lab 1",
-    "section": "",
-    "text": "Download this page as PDF\nUngraded Tuesday lab (~80 min). Paper quiz Friday from the Quiz 1 study bank (this lab + Ch. 1).\n\nOpen in Colab\n\n\n\nOpen In Colab\n\n\nNotebook file: lab-01.ipynb.\n\n\nWhat you will do\nReview the four steps of supervised learning (§1.3) for logistic regression, with the math in the notebook. Fit one 2-D example the DATA 322 way (sklearn.linear_model.LinearRegression / LogisticRegression and statsmodels Logit), then rebuild the same example in PyTorch using nn.Sequential + sigmoid + BCELoss.\n\n\n\n\n\n\nReuseCreative Commons Attribution-NonCommercial 4.0 International(View License)"
-  },
-  {
-    "objectID": "data/project-1/data-card.html",
-    "href": "data/project-1/data-card.html",
-    "title": "Project 1 data card",
-    "section": "",
-    "text": "Download this page as PDF\nDataset: properties_modeling_v4.csv\nStudent release of the Model 1 table (v3 build). One file; splits are pre-assigned (incident-grouped)."
-  },
-  {
-    "objectID": "data/project-1/data-card.html#splits-do-not-reshuffle",
-    "href": "data/project-1/data-card.html#splits-do-not-reshuffle",
-    "title": "Project 1 data card",
-    "section": "Splits (do not reshuffle)",
-    "text": "Splits (do not reshuffle)\n\n\n\n\n\n\n\nsplit\nRole\n\n\n\n\ntrain\nFit models, compute imputation/encoding statistics\n\n\nselection\nCompare models, thresholds, hyperparameters, feature choices\n\n\nassessment\nOne final report — touch only after you lock your model"
-  },
-  {
-    "objectID": "data/project-1/data-card.html#outcome-columns",
-    "href": "data/project-1/data-card.html#outcome-columns",
-    "title": "Project 1 data card",
-    "section": "Outcome columns",
-    "text": "Outcome columns\n\n\n\n\n\n\n\nColumn\nDescription\n\n\n\n\ndamage_category\nDINS damage label (5 levels; use for baseline rates)\n\n\ndamage_ordinal\n0 = No Damage … 4 = Destroyed\n\n\ndamage_ratio_mid\nMidpoint damage fraction proxy\n\n\nserious_damage\nBinary (Major/Destroyed = 1) — common classification target"
-  },
-  {
-    "objectID": "data/project-1/data-card.html#feature-blocks-map-to-cdi-modules",
-    "href": "data/project-1/data-card.html#feature-blocks-map-to-cdi-modules",
-    "title": "Project 1 data card",
-    "section": "Feature blocks (map to CDI modules)",
-    "text": "Feature blocks (map to CDI modules)\n\nStructure s: structure_*, roof_construction, …, propane_tank_distance, outbuildings, cars_on_property\nExposure x: latitude, longitude, county, city, community, assessed_improved_value, elevation_m, slope_deg, …\nStatic hazard H: fhsz_category, wrc_burn_probability, wrc_risk_to_potential_structures\nEvent fire F: fire_inside_perimeter, fire_distance_km, fire_perimeter_acres"
-  },
-  {
-    "objectID": "data/project-1/data-card.html#original-data-sources-for-feature-documentation",
-    "href": "data/project-1/data-card.html#original-data-sources-for-feature-documentation",
-    "title": "Project 1 data card",
-    "section": "Original data sources (for feature documentation)",
-    "text": "Original data sources (for feature documentation)\n\n\n\nLayer\nSource\n\n\n\n\nDINS inspections\nCAL FIRE Damage Inspection (DINS)\n\n\nFire perimeters (event F)\nCalifornia Historical Fire Perimeters\n\n\nFHSZ\nCAL FIRE Fire Hazard Severity Zones\n\n\nWRC hazard rasters\nUSFS Wildfire Risk to Communities (RDS-2020-0016-2)\n\n\nElevation / slope\nUSGS 3DEP Elevation"
-  },
-  {
-    "objectID": "data/project-1/data-card.html#columns-to-treat-carefully",
-    "href": "data/project-1/data-card.html#columns-to-treat-carefully",
-    "title": "Project 1 data card",
-    "section": "Columns to treat carefully",
-    "text": "Columns to treat carefully\n\nIdentifiers (not features by default): property_id, global_id, incident_id, incident_name, address fields, apn\nPost-event (justify if used): defensive_actions, where_fire_started_on_structure, what_fire_started_from\nMetadata: fire_match_method, split"
-  },
-  {
-    "objectID": "data/project-1/data-card.html#caveats",
-    "href": "data/project-1/data-card.html#caveats",
-    "title": "Project 1 data card",
-    "section": "Caveats",
-    "text": "Caveats\n\nConditional sample: structures inspected in/near wildfires.\nMany structure fields are inspector-recorded after the fire.\n~5% of rows lack a matched fire perimeter (fire_distance_km missing)."
-  },
-  {
     "objectID": "assessments.html",
     "href": "assessments.html",
     "title": "Assessments",
     "section": "",
     "text": "Download this page as PDF\n\nOverview\n\n\n\nComponent\nWeight\n\n\n\n\nQuizzes\n40%\n\n\nProject 1 — wildfire insurance AI lab\n20%\n\n\nProject 2 — energy prosumption competition\n20%\n\n\nProject 3 — Code of Conduct + Expert-Witness Hearing\n20%\n\n\n\nThere are no midterms and no written final exam. Project 3 uses the final-exam time slot for the Code of Conduct ratification and the Expert-Witness Hearing.\nLabs are Colab demos and practice unless the schedule marks a project lab.\nStepping stones are project checkpoints. They count toward the related project grade.\n\n\nQuizzes (40%)\nSee Canvas.\n\n\nProjects (20% + 20% + 20%)\nEach project has its own page (description, stages, deliverables):\n\nProject 1: Wildfire insurance AI lab — Model 1 / Model 2 paths / federation; PreFinal plan Tue Oct 13; portfolio lab Tue Dec 1\nProject 2: Energy prosumption competition — model due Fri Dec 4 (Canvas); presentations Tue Dec 8\nProject 3: Code of Conduct + Blind Expert-Witness Hearing — kickoff Wed Dec 2; briefs due Fri Dec 11; jury + hearing Fri Dec 18\n\n\n\n\n\n\n\nReuseCreative Commons Attribution-NonCommercial 4.0 International(View License)"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "DATA 422: Advanced Data Science Methods and Ethics",
-    "section": "",
-    "text": "Start with the course schedule for the recommended path through the material.\nSee the syllabus for policies and grading.\nReadings and outlines will live under lectures.\nAssessments lists quizzes, projects, and stepping stones.\nTextbook and tools will be collected on resources.\n\nDownload this page as PDF"
-  },
-  {
-    "objectID": "index.html#quick-start",
-    "href": "index.html#quick-start",
-    "title": "DATA 422: Advanced Data Science Methods and Ethics",
-    "section": "",
-    "text": "Start with the course schedule for the recommended path through the material.\nSee the syllabus for policies and grading.\nReadings and outlines will live under lectures.\nAssessments lists quizzes, projects, and stepping stones.\nTextbook and tools will be collected on resources.\n\nDownload this page as PDF"
-  },
-  {
-    "objectID": "index.html#instructor",
-    "href": "index.html#instructor",
-    "title": "DATA 422: Advanced Data Science Methods and Ethics",
-    "section": "Instructor",
-    "text": "Instructor\nDr. Rosanna Overholser\nEmail: rho3@humboldt.edu\nOffice: BSS 334\nOffice hours: Wednesdays 12:30–2:30 p.m. in the Learning Center (first floor of the library); Thursdays 11:00–11:50 a.m. in BSS 334; or by appointment."
-  },
-  {
-    "objectID": "index.html#welcome",
-    "href": "index.html#welcome",
-    "title": "DATA 422: Advanced Data Science Methods and Ethics",
-    "section": "Welcome",
-    "text": "Welcome\nThis website hosts materials for DATA 422: Advanced Data Science Methods and Ethics (4 units) at Cal Poly Humboldt, Fall 2026.\nLecture: Monday, Wednesday, Friday, 11:00–11:50 a.m., NR 224 (DATA 422-10, Class Number 42778).\nLab: Tuesday, 11:00 a.m.–12:50 p.m., BSS 313 (DATA 422-11, Class Number 42779).\nProject 3 presentations are Friday, December 18, 10:20 a.m.–12:10 p.m., NR 224."
-  },
-  {
-    "objectID": "index.html#grading-snapshot",
-    "href": "index.html#grading-snapshot",
-    "title": "DATA 422: Advanced Data Science Methods and Ethics",
-    "section": "Grading snapshot",
-    "text": "Grading snapshot\n\n\n\nComponent\nWeight\n\n\n\n\nQuizzes\n40%\n\n\nProject 1\n20%\n\n\nProject 2\n20%\n\n\nProject 3\n20%\n\n\n\nDetails are on Assessments and the syllabus."
-  },
-  {
-    "objectID": "labs/lab-02.html",
-    "href": "labs/lab-02.html",
-    "title": "Lab 2",
-    "section": "",
-    "text": "Download this page as PDF\nUngraded. Paper quiz Friday from the Quiz 2 study bank (Ch. 2 + Lab 2).\n\nOpen in Colab\n\n\n\nOpen In Colab\n\n\nNotebook: lab-02.ipynb. CPU runtime.\n\n\nWhat you will do\n\nJIT OOP + nn.Module — class, self, __init__; then fit \\(\\sin x\\) + noise; plot data, true curve, and prediction; change depth, width, or activation from a config block.\nHeads — same skeleton for numeric (MSE), binary (one logit + BCEWithLogitsLoss), and three-class (softmax + cross_entropy).\nCh. 2 text — word tokenization (theLMbook style), nn.Embedding, next-token loss, perplexity.\n\nWildfire Model 1 is on the Project 1 stepping stone (due Wed Sep 9), not in this lab.\n\n\nBefore you leave\nWork the Quiz 2 study bank before Friday’s paper quiz.\n\n\n\n\n\n\nReuseCreative Commons Attribution-NonCommercial 4.0 International(View License)"
-  },
-  {
-    "objectID": "labs/lab-04.html",
-    "href": "labs/lab-04.html",
-    "title": "Lab 4",
-    "section": "",
-    "text": "Download this page as PDF\nUngraded. Template memos, temperature scaling, probability fidelity. Paper Quiz 3 (Fri Sep 18).\n\nOpen in Colab\n\n\n\nOpen In Colab\n\n\nNotebook: lab-04.ipynb. CPU.\n\n\nProject (separate)\nWeek 4 stone: template vs LoRA faithfulness on held-out packets.\n\n\n\n\n\n\nReuseCreative Commons Attribution-NonCommercial 4.0 International(View License)"
   },
   {
     "objectID": "lectures.html",
@@ -364,45 +161,24 @@
     "text": "Week 1 — Contracts, loss, and tokens\nAug 24–28. Project 1 starts; Model 1 is not a premium.\n\nCourse path\n\n\n\nStep\nMaterial\n\n\n\n\nMon\nWeek 1 Monday — syllabus\n\n\nLab\nLab 1 · Open in Colab\n\n\nWed\nWeek 1 Wednesday — wildfire contract + Ch. 1\n\n\nFri\nWeek 1 Friday — Ch. 2 · paper Quiz 1\n\n\nStudy\nQuiz 1 bank\n\n\nStone\nProject 1 stone 1 (due Wed Sep 9, 11:59 p.m.)\n\n\n\n\n\nMonday — Syllabus and course path\n24 Aug · essential · no LM-book chapter yet\n\nFind the syllabus, schedule, lab Colab, quiz study bank, and Project 1 stepping stone.\nDistinguish ungraded Colab lab, paper Friday quiz, and project stepping stone.\nState the grade weights (quizzes 40%; three projects 20% each) and that there is no written final.\nOpen Google Colab with a Humboldt account and name CPU vs GPU for these labs.\n\n\n\nWednesday — Wildfire contract and Chapter 1\n26 Aug · essential · LM book Ch. 1\n\nDistinguish hazard, risk, observed damage, and a premium or coverage decision.\nState the Model 1 target as \\(\\mathbb{P}(\\texttt{serious\\_damage}=1 \\mid \\text{inspected in/near a fire perimeter})\\) and name what that probability is not.\nDefine \\(z\\) (logit), \\(\\hat y\\), \\(y\\), and a scalar loss; say why we update opposite the gradient.\nPut zero_grad, forward, backward, and step in order and say which line writes .grad.\nExplain why street, APN, and lat/lon are stripped from the student table.\n\n\n\nFriday — Tokens, embeddings, likelihood\n28 Aug · essential · LM book Ch. 2 · paper Quiz 1 (Ch. 1 + Lab 1)\n\nContrast a one-hot vector with a learned embedding.\nInterpret cosine similarity near \\(1\\), \\(0\\), and \\(-1\\).\nDescribe tokenization and why the tokenizer changes sequence length \\(T\\).\nState what a bigram / next-token model is estimating and why lower NLL is better on the same data."
   },
   {
-    "objectID": "projects/project-1.html",
-    "href": "projects/project-1.html",
-    "title": "Project 1: Wildfire insurance AI lab",
+    "objectID": "resources.html",
+    "href": "resources.html",
+    "title": "",
     "section": "",
-    "text": "Download this page as PDF\nWeight: 20% of the course (stepping stones and checkpoints count toward this project, not toward labs).\nBuild a wildfire / fire-insurance system for an educational insurer setting (Redwood Mutual–style): a quantitative Model 1 (household damage risk) and an evidence-to-text Model 2 path, plus a short federation experiment on part of Model 1. The class later compares portfolio values when planned components are assembled.\n\n\n\n\n\n\nNote\n\n\n\nThe old “full package due Friday, October 2” date on earlier pages is out of date. October 2 is a checkpoint. Portfolio close is in week 14 lab (December 1). See stages below.\n\n\n\nTarget (do not loosen this language)\nWe estimate\n\\[\\mathbb{P}(\\texttt{serious\\_damage}=1 \\mid \\text{fire contact context},\\; s,\\; x,\\; \\mathcal{F}_{\\text{event}})\\]\nusing CAL FIRE DINS structure, exposure, and hazard-context features (see data card).\nserious_damage is 1 for Major or Destroyed, 0 for No Damage / Affected / Minor. Inaccessible rows are out of the supervised table.\nThis is not an annual household loss probability, not a premium, and not a coverage decision. A separate rule (threshold / abstain / specialist review) turns scores into an action. Model 2 may describe that action; it may not invent coverage.\n\n\nStages and deliverables\n\n\n\nStage\nWhen\nWhat you do\nDeliverable\n\n\n\n\nKickoff\nWeek 1\nWildfire contract; Model 1 target ≠ premium\nFollow Stone 1 setup\n\n\nModel 1\nWeeks 1–3\nFit / compare damage-risk models; build evidence packets\nStone 1 (EDA + first model); week-3 packet stone\n\n\nModel 2 paths\nWeeks 3–6\nWork toward one path: A deterministic template · B tiny specialized LM · C pretrained LM · D LoRA fine-tune\nFaithfulness comparisons; path choice locked by week 6\n\n\nFederation\nWeek 5\nLocal-only vs pooled vs FedAvg on a Model 1 head\nFederation + short threat-model stone\n\n\nCheckpoint\nFri Oct 2\nPackage what you have so far\nCheckpoint submission (not final portfolio)\n\n\nPreFinal plan\nTue Oct 13 (lab)\nFinalize which stages/components enter the insurance portfolio\nPreFinal stepping-stone plan\n\n\nPortfolio close\nTue Dec 1 (lab)\nRun portfolio notebook (EAL / AEP–PML / stress); fill company-style report shell; stress-flagged reports only; instructor holds back 10 audit policies\nSee final deliverable below\n\n\n\n\n\nData\nDownload properties_modeling_v4.csv. The split column is pre-set:\n\n\n\nSplit\nRole\n\n\n\n\ntrain\nFit models; compute encoding / imputation statistics\n\n\nselection\nCompare models and metrics\n\n\nassessment\nFinal evaluation only (later stones)\n\n\n\nColumn definitions: Project 1 data card. Source: public CAL FIRE DINS with joined hazard and fire-perimeter layers.\n\n\nStepping stones (posted)\n\n\n\nStone\nDue\nWhat you turn in\n\n\n\n\nStone 1\nWed Sep 9, 11:59 p.m.\nEDA + feature deep dive + first model on selection\n\n\n\nLater stones (packets, faithfulness, federation) are announced in Canvas / lecture when that week opens.\n\n\nFinal deliverable (portfolio close)\nYou bring three frozen artifacts from your PreFinal plan: damage model, explanation/packet method, and Team A–D report generator.\nYou run / receive:\n\nInstructor portfolio notebook → company vs public-proxy vs stress dollars and graphs (full 5,000 scored).\n\nPackets/narrative reports only when stress/disagreement is large (not all 5,000). Hand-check those.\n\nMostly written company memo (Project1_Final_Report_STUDENT.qmd → Word/PDF, or Word shell): selection rationale + interpretation of insurance metrics leadership cares about (EAL, PML/AEP, disagreement footprint, review capacity).\n\nAn instructor_run/ entrypoint so Model Risk can score 10 held-back policies (normals + extremes) you never see in advance.\n\nDraft templates live under drafts/incoming/wildfire-insurance-project/redwood-final-integration/ until posted to Canvas.\nSee Assessments and the schedule.\n\n\n\n\n\n\nReuseCreative Commons Attribution-NonCommercial 4.0 International(View License)"
+    "text": "Code\n\n\n\n\n\nTextbook and readings\n\nAndriy Burkov, The Hundred-Page Language Models Book (free online). Chapters are assigned on the schedule.\nSelected Karpathy Zero-to-Hero clips in weeks 1–2 (tiny autograd / makemore / GPT).\n\n\n\nComputing — Google Colab\nLabs run in Google Colab with your Cal Poly Humboldt Google account. Colab already has PyTorch.\nEach lab page has an Open in Colab badge and the .ipynb file. Notebooks are copied to the public course GitHub repo when the site is published so Colab can load them (the private source repo is not accessible to Colab).\n\n\n\n\n\n\nReuseCreative Commons Attribution-NonCommercial 4.0 International(View License)"
   },
   {
-    "objectID": "projects/project-3.html",
-    "href": "projects/project-3.html",
-    "title": "Project 3: Code of Conduct and Blind Expert-Witness Hearing",
+    "objectID": "license.html",
+    "href": "license.html",
+    "title": "License",
     "section": "",
-    "text": "Download this page as PDF\nWeight: 20% of the course.\nTwo components, built during the ten ethics sessions (weeks 12–15) and finished in the final-exam slot (week 16). There is no written final.\nCase for Part II: A blind model-validation hearing. All three teams use the same anonymized evidence packet (synthetic figures; no real-case identity until after the jury decision). Team instructions and the packet are posted in Canvas when week 14 opens.\n\nPart I — DATA 422 Code of Conduct\nAll students develop a shared professional code grounded in the ten Spence / case-study sessions (advocacy, transparency, listening, power, professional courage, restorative ethics, privacy, AI and audience, fairness, advocacy workshop).\nDeliverable: Class ratifies the Code of Conduct in the Friday, December 18 final-exam slot (drafted asynchronously after Ethics 9; polished earlier in the ethics sequence).\n\n\nPart II — Blind Expert-Witness Hearing\nThree teams of four students:\n\n\n\n\n\n\n\nTeam\nRole\n\n\n\n\nA — Pro\nSeven-step Spence-style argument for one side of the assigned claim\n\n\nB — Against\nSeven-step Spence-style argument against\n\n\nC — Jury\nEvaluates both arguments and writes a seven-step final decision\n\n\n\n\n\nStages and deliverables\n\n\n\n\n\n\n\n\nStage\nWhen\nWhat\n\n\n\n\nEthics sessions 1–10\nWeeks 12–15\nBuild skills and draft the Code of Conduct\n\n\nKickoff\nWed Dec 2 (week 14)\nAssign pro / against / jury; distribute blind evidence packet\n\n\nTeam collaboration\nFri Dec 4 (week 14)\nAfter Ethics 7 (privacy): ~35–40 min to read the packet, organize roles, and identify questions · Project 2 model also due (Canvas)\n\n\nFairness + Code draft\nWed Dec 9 (week 15)\nEthics 9: algorithmic fairness; continue Code of Conduct draft asynchronously (ratify at final)\n\n\nPro / against due\nFri Dec 11, before class\nTeam A and Team B seven-step arguments submitted\n\n\nAdvocacy workshop / jury starts\nFri Dec 11 (Ethics 10)\nJury receives both briefs; preliminary review and questions; advocacy practice\n\n\nJury due\nFri Dec 18, before 10:20 a.m.\nJury seven-step evaluation + final decision\n\n\nFinal hearing\nFri Dec 18, 10:20 a.m.–12:10 p.m., NR 224\nPresent; jury shares decision; then instructor reveal and discussion; ratify Code of Conduct\n\n\n\n\n\nEthics sessions (context)\nThe ten sessions use Gerry Spence, How to Argue and Win Every Time, plus case studies (e.g. Google Flu Trends / FAIR, Belmont, RoboDebt, Horizon, remote proctoring / Canvas analytics, ALEKS / AI assessment, fairness metrics). Veterans Day (Nov 11) and a cancelled class (Nov 13) are skipped; the sequence still lands on ten meeting days before the hearing.\nSee the schedule and Assessments.\n\n\n\n\n\n\nReuseCreative Commons Attribution-NonCommercial 4.0 International(View License)"
+    "text": "Unless otherwise noted, all materials on this website are licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.\n\n\nYou are free to:\n\nShare — copy and redistribute the material in any medium or format\nAdapt — remix, transform, and build upon the material\n\nUnder the following terms:\n\nAttribution — You must give appropriate credit to Dr. Rosanna Overholser, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.\nNonCommercial — You may not use the material for commercial purposes.\n\nNo additional restrictions — You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.\n\n\n\nWhen using or adapting these materials, please provide attribution in the following format:\n\nThis work is based on materials by Dr. Rosanna Overholser for DATA 422: Advanced Data Science Methods and Ethics, licensed under CC BY-NC 4.0.\n\n\n\n\nThe page-banner photograph, Best of Humboldt, is by Cal Poly Humboldt on Flickr and is all rights reserved. It is not covered by the CC BY-NC license for these course materials.\n\n\n\nRemixed materials will be noted with their original source and license. When remixing these materials, you must comply with both this license and the original source license.\n\n\n\nIf you have questions about using these materials or need clarification on the license terms, please contact Dr. Rosanna Overholser at rho3@humboldt.edu."
   },
   {
-    "objectID": "quizzes/quiz-01-prep.html",
-    "href": "quizzes/quiz-01-prep.html",
-    "title": "Quiz 1 study bank",
+    "objectID": "license.html#creative-commons-attribution-noncommercial-4.0-international-cc-by-nc-4.0",
+    "href": "license.html#creative-commons-attribution-noncommercial-4.0-international-cc-by-nc-4.0",
+    "title": "License",
     "section": "",
-    "text": "Download this page as PDF\nThe Friday quiz will have a few of these questions. Work the set. This first quiz will be graded on participation, not correctness.\nReading: Hundred-Page Language Models Book Ch. 1.\nLab: Lab 1 notebook.\n\nFrom the Reading:\n\n[Concept] Consider the general model \\(y=f(x)\\). What are \\(x\\), \\(y\\), and \\(f\\) in supervised learning? (§1.2)\n[Concept] List the four steps of the supervised ML process. (§1.3)\n[Concept] Why do we need a loss function? Give one example of a loss function that is appropriate for linear regression. (§1.2–§1.3)\n[Math] Rewrite \\(y = wx + b\\) for two features using vector notation. (§1.4)\n[Math] For \\([1,0]\\) and \\([0,1]\\): compute cosine similarity and say whether the vectors point the same way. (§1.4)\n[Concept] Are “parameters” and “weights” used interchangeably in this chapter? What are the parameters in \\(y=wx+b\\)? (§1.2)\n[Concept] In logistic regression, consider the standard meaning of \\(z\\), \\(\\hat p\\), \\(\\hat y\\), and \\(y\\). Which is the logit, the predicted probability, the predicted label, and the observed label? (§1.7–§1.8 + Lab 1)\n[Math] Write the logistic model in standard notation and the sigmoid \\(\\sigma(z)\\). (§1.7)\n[Math] Write the equation for binary cross-entropy for one example. (§1.7)\n[Concept] Why do we have to use iterative optimization (like gradient descent) for logistic regression? (§1.7)\n\n\n\nLab / code\n\n[Code] What does loss.backward() compute, and what does optimizer.step() do next?\n[Code] In\nmodel = nn.Sequential(\n    nn.Linear(2, 1),\n    nn.Sigmoid()\n)\nwhat do 2 and 1 represent? Which tensor is \\(z\\), and which is \\(\\hat p\\)? How do you get \\(\\hat y\\) from \\(\\hat p\\)?\n[Math] Suppose we have layer = nn.Linear(12, 1). How many trainable numbers (weights + bias) are in this layer? If the input has shape (32, 12), what is the output shape?\n[Lab] Suppose that network has almost zero training loss on a tiny dataset. Name a potential problem.\n\n\n\n\n\n\n\nReuseCreative Commons Attribution-NonCommercial 4.0 International(View License)"
-  },
-  {
-    "objectID": "schedule.html",
-    "href": "schedule.html",
-    "title": "Schedule",
-    "section": "",
-    "text": "Lecture: Monday, Wednesday, Friday, 11:00–11:50 a.m., NR 224.\nLab: Tuesday, 11:00 a.m.–12:50 p.m., BSS 313.\nFall break is not a numbered week. Teaching weeks are 1–15. Week 16 is the final-exam slot only (no lecture / no lab).\nProjects: Project 1 (wildfire insurance) · Project 2 (energy competition) · Project 3 (Code of Conduct + Blind Expert-Witness Hearing).\n\n\n\nWeek\nMonday\nTuesday (lab — demo / practice, no points)\nWednesday\nFriday\n\n\n\n\n1\nAug 24Syllabus · Project 1 kickoff (fire insurance)\nAug 25Lab 1: §1.3 logistic, sklearn/statsmodels, Sequential\nAug 26Wildfire contract; Model 1 target; Ch 1: loss, gradients, training loop\nAug 28Ch 2: tokens, embeddings, likelihood\n\n\n2\nAug 31Ch 3: RNNs\nSep 1Lab 2: MLP + Ch. 2 tokens / perplexity\nSep 2Ch 4: attention, Transformers\nSep 4CNN appendix: conv, U-Net, wildfire representations\n\n\n3\nSep 7Labor Day — no class\nSep 8Lab 3: transfer, attributions, evidence packets, LoRA smoke\nSep 9Ch 5: pretraining and adaptation · Project 1 stone: packets\nSep 11Ch 5: SFT, LoRA, hallucination\n\n\n4\nSep 14Calibration, thresholds, abstention\nSep 15Lab 4: template vs base vs LoRA\nSep 16When does an LLM beat a template? · Project 1 stone: faithfulness\nSep 18Ch 6 start: open models, disagreement\n\n\n5\nSep 21Federated vs local vs centralized\nSep 22Lab 5: federation and privacy layers\nSep 23Ch 6 systems and/or Project 1 work\nSep 25Model-risk committee · Project 1 stone: Fed + threat model\n\n\n6\nSep 28Project 1 work / revision clinic (no new book topic)\nSep 29Lab 6: Project 1 polish — choose path A–D; integrate\nSep 30Project 1 work (paths / report; not AutoML)\nOct 2Project 1 checkpoint (package what you have — not portfolio close)\n\n\n7\nOct 5Multivariate: Hotelling (T^2), multivariate normal\nOct 6Lab: work on report generators\nOct 7PCA vs MDS vs embeddings\nOct 9Multivariate (t) / review\n\n\n8\nOct 12Big data: hardware and profiling\nOct 13Lab: finalize Project 1 (fire insurance) plan — choose stages/paths (PreFinal)\nOct 14Memory, dtypes, crash modes\nOct 16Cloud / storage vocabulary\n\n\n9\nOct 19Pandas vs Polars at scale\nOct 20Lab 9: 100GB six shared tasks\nOct 21Wildfire / buildings profiling\nOct 23In-class worksheet\n\n\n10\nOct 26Spark: session, plans, NRP/containers\nOct 27Lab 10: Spark decision-tree Colab\nOct 28Spark SQL and ML pipeline pieces\nOct 30Project 2 intro\n\n\n11\nNov 2AutoML methods\nNov 3Lab: AutoML harder / Stage 2\nNov 4GBDT, ARIMA, ensembles\nNov 6Certificates / jobs (short); ethics preview\n\n\n12\nNov 9Ethics 1: The Data Scientist as AdvocateSpence Ch. 1–2; defective rebar; intro to seven-step argument\nNov 10Lab: Project 2 work\nNov 11Veterans Day — no class\nNov 13Cancelled — no class\n\n\n13\nNov 16Ethics 2: Transparency and ReproducibilitySpence Ch. 4; Google Flu Trends; FAIR; NASA open science\nNov 17Lab: Project 2 work\nNov 18Ethics 3: Listening and Epistemic HumilitySpence Ch. 5; gluten story; Analyst Next Door; Ioannidis; Belmont\nNov 20Ethics 4: Power and Algorithmic AccountabilitySpence Ch. 3; RoboDebt; income-averaging\n\n\n—\nNov 23Fall break — no class\nNov 24Fall break — no class\nNov 25Fall break — no class\nNov 27Fall break — no class\n\n\n14\nNov 30Ethics 5: Professional CourageSpence Ch. 15; Horizon; Dismissed Digital-Twin exercise\nDec 1Lab: assemble Project 1 planned components; compare insurance-company portfolio values\nDec 2Ethics 6: Restorative Ethics and ReformSpence Ch. 16; RoboDebt/Horizon follow-up; J&J baby powder+ Project 3 start: assign pro / against / jury; distribute blind evidence packet\nDec 4Ethics 7: Privacy, Surveillance, and ConsentSpence Ch. 6; remote proctoring; Canvas / learning analytics~35–40 min team collaboration on evidence packetProject 2 energy-competition model due (Canvas)\n\n\n15\nDec 7Ethics 8: AI, Assessment, and AudienceSpence Ch. 8–9; ALEKS; AI-assisted coursework; arguments for different audiences\nDec 8Lab: each student presents Project 2 energy model (&lt;10 min); announce energy-competition winner\nDec 9Ethics 9: Algorithmic FairnessReview Spence Ch. 8; subgroup confusion matrices; draft Code of Conduct asynchronously (ratify at final)\nDec 11Before class: Team A & B seven-step arguments dueIn class: Ethics 10: Final Advocacy WorkshopSpence Ch. 10 (selected); jury receives briefs, preliminary review and questionsLast class\n\n\n\n\n\n\nWeek\nFinal exam slot only (no lecture / no lab)\n\n\n\n\n16\nFriday, December 18, 10:20 a.m.–12:10 p.m., NR 224 — Project 3: ratify DATA 422 Code of Conduct + Blind Expert-Witness Hearing (jury decision due before 10:20 a.m.)\n\n\n\n\n\n\n\n\n\n\n\nBook\nCalendar\nProject 1 use\n\n\n\n\nCh 3\nWeek 2 M\nRNN as the sequence bridge\n\n\nCh 4\nWeek 2 W\nTiny GPT; Model 2 anatomy\n\n\nCNN appendix\nWeek 2 F\nConv/U-Net; optional image/open-model features\n\n\nCh 5\nWeek 3 W–F\nPretrain, SFT, LoRA, hallucination\n\n\nCh 6\nWeeks 4–5\nOpen models, compression, VLMs, systems, federation\n\n\n\nKarpathy micrograd / makemore stay as short demos inside weeks 1–2, not extra weeks.\n\nArc\n\nWeeks 1–6: Hundred-Page LM Book + Project 1 (some lecture days are project work only).\nWeek 7: Multivariate statistics.\nWeeks 8–11: Big data + Project 2 (Project 1 PreFinal plan sits in week 8 lab).\nWeeks 12–15: Ten ethics sessions + Project 3 kickoff and argument work (labs Nov 10 and Nov 17 are Project 2 work time).\nWeek 16: Final hearing only.\n\n\n\n\n\n\n\nReuseCreative Commons Attribution-NonCommercial 4.0 International(View License)"
-  },
-  {
-    "objectID": "stepping-stones/project-1-stone-02.html",
-    "href": "stepping-stones/project-1-stone-02.html",
-    "title": "Project 1 — Stepping stone 2",
-    "section": "",
-    "text": "Download this page as PDF\nDue: Wednesday, 11:59 p.m. (see Canvas)\nCounts toward: Project 1 (not a lab grade)\nStart from: your stepping stone 1 notebook\nData: the same properties_modeling_v4.csv\n\n\nWhat to do\nTake your stepping stone 1 notebook and fit three more models to the fire-insurance data, the same three families as in the architecture lab:\n\nan RNN (Elman cell, one encoded column at a time);\na 1D CNN;\nan attention block (no causal mask — the label is the row, not the next token).\n\nUse the same split column. Fit on train. Compare on selection. Encode categoricals, standardize and fill missing values using rules fit on train only.\nState the tensor shape for each model: what one step of the sequence is, and how many columns you kept. Column order and which columns you include can change the RNN and CNN; they change attention only if you add a position mark. Say what you chose.\nThe cutoff that turns a probability into a class is a choice. Use 0.5 so the three confusion matrices match the lab, unless you declare a different cutoff (be sure to choose it on train and selection only).\n\n\nAssessment\nPick one model using selection only (your stone 1 model may be the comparison, but you still must fit the three above). Then score that one model once on assessment. Do not fit or retune after you look at assessment.\n\n\nWhat to submit\nOne notebook export:\n\nthe three fits, each with train vs selection loss and the selection metric you used in stone 1;\na short note on input shape for the RNN, CNN, and attention model;\nwhich model you chose, and why, from selection;\none assessment result for that model only.\n\n\n\n\n\n\n\nReuseCreative Commons Attribution-NonCommercial 4.0 International(View License)"
-  },
-  {
-    "objectID": "stepping-stones/project-1-week-02.html",
-    "href": "stepping-stones/project-1-week-02.html",
-    "title": "Project 1 — Week 2 stepping stone",
-    "section": "",
-    "text": "Download this page as PDF\nStatus: Not assigned yet.\nThe wildfire logistic + RiskMLP baseline that used to be split across week 1 and week 2 is now a single checkpoint:\n\nProject 1 stone 1 stepping stone — due Wednesday, September 9, 11:59 p.m.\n\nThis page will be updated when the next Project 1 checkpoint is ready (likely due a later Wednesday in September).\n\n\n\n\n\nReuseCreative Commons Attribution-NonCommercial 4.0 International(View License)"
+    "text": "Unless otherwise noted, all materials on this website are licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.\n\n\nYou are free to:\n\nShare — copy and redistribute the material in any medium or format\nAdapt — remix, transform, and build upon the material\n\nUnder the following terms:\n\nAttribution — You must give appropriate credit to Dr. Rosanna Overholser, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.\nNonCommercial — You may not use the material for commercial purposes.\n\nNo additional restrictions — You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.\n\n\n\nWhen using or adapting these materials, please provide attribution in the following format:\n\nThis work is based on materials by Dr. Rosanna Overholser for DATA 422: Advanced Data Science Methods and Ethics, licensed under CC BY-NC 4.0.\n\n\n\n\nThe page-banner photograph, Best of Humboldt, is by Cal Poly Humboldt on Flickr and is all rights reserved. It is not covered by the CC BY-NC license for these course materials.\n\n\n\nRemixed materials will be noted with their original source and license. When remixing these materials, you must comply with both this license and the original source license.\n\n\n\nIf you have questions about using these materials or need clarification on the license terms, please contact Dr. Rosanna Overholser at rho3@humboldt.edu."
   }
 ]
