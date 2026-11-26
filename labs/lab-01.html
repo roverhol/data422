@@ -79,7 +79,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-e3adbaa939bcd423dddc8c8a834270b4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-50eb5b89b0de81519140945548e2bba6.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -125,7 +125,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <ul>
   <li><a href="#open-in-colab" id="toc-open-in-colab" class="nav-link active" data-scroll-target="#open-in-colab">Open in Colab</a></li>
   <li><a href="#what-you-will-do" id="toc-what-you-will-do" class="nav-link" data-scroll-target="#what-you-will-do">What you will do</a></li>
-  <li><a href="#project-separate" id="toc-project-separate" class="nav-link" data-scroll-target="#project-separate">Project (separate)</a></li>
   </ul>
 <div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="lab-01.pdf"><i class="bi bi-file-pdf"></i>PDF</a></li></ul></div></nav>
 </nav>
@@ -162,7 +161,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <h1>Open in Colab</h1>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="https://colab.research.google.com/github/roverhol/data422-private/blob/main/labs/lab-01.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" class="img-fluid figure-img"></a></p>
+<p><a href="https://colab.research.google.com/github/roverhol/data422/blob/main/labs/lab-01.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" class="img-fluid figure-img"></a></p>
 <figcaption>Open In Colab</figcaption>
 </figure>
 </div>
@@ -170,11 +169,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="what-you-will-do" class="level1">
 <h1>What you will do</h1>
-<p>Review the <strong>four steps</strong> of supervised learning (§1.3) for logistic regression, with the math in the notebook. Fit one 2-D example the DATA 322 way (<code>sklearn.linear_model.LinearRegression</code> / <code>LogisticRegression</code> and <code>statsmodels</code> <code>Logit</code>), then rebuild <strong>the same example</strong> in PyTorch using only <code>nn.Sequential</code> + sigmoid + <code>BCELoss</code>.</p>
-</section>
-<section id="project-separate" class="level1">
-<h1>Project (separate)</h1>
-<p><a href="../stepping-stones/project-1-week-01.html">Project 1 week 1</a> uses the wildfire table. That stone uses logits + <code>BCEWithLogitsLoss</code> (same logistic model, different wrapper).</p>
+<p>Review the four steps of supervised learning (§1.3) for logistic regression, with the math in the notebook. Fit one 2-D example the DATA 322 way (<code>sklearn.linear_model.LinearRegression</code> / <code>LogisticRegression</code> and <code>statsmodels</code> <code>Logit</code>), then rebuild the same example in PyTorch using <code>nn.Sequential</code> + sigmoid + <code>BCELoss</code>.</p>
 
 
 <!-- -->
@@ -653,22 +648,18 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="fu"># Open in Colab</span></span>
 <span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>::: {.content-visible when-format="html"}</span>
-<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a><span class="co">[</span><span class="al">![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)</span><span class="co">](https://colab.research.google.com/github/roverhol/data422-private/blob/main/labs/lab-01.ipynb)</span></span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a><span class="co">[</span><span class="al">![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)</span><span class="co">](https://colab.research.google.com/github/roverhol/data422/blob/main/labs/lab-01.ipynb)</span></span>
 <span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>:::</span>
 <span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a>::: {.content-visible when-format="pdf"}</span>
-<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a><span class="co">[</span><span class="ot">Open in Colab</span><span class="co">](https://colab.research.google.com/github/roverhol/data422-private/blob/main/labs/lab-01.ipynb)</span></span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a><span class="co">[</span><span class="ot">Open in Colab</span><span class="co">](https://colab.research.google.com/github/roverhol/data422/blob/main/labs/lab-01.ipynb)</span></span>
 <span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a>:::</span>
 <span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a>Notebook file: <span class="co">[</span><span class="ot">lab-01.ipynb</span><span class="co">](lab-01.ipynb)</span>.</span>
 <span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a><span class="fu"># What you will do</span></span>
 <span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a>Review the **four steps** of supervised learning (§1.3) for logistic regression, with the math in the notebook. Fit one 2-D example the DATA 322 way (`sklearn.linear_model.LinearRegression` / `LogisticRegression` and `statsmodels` `Logit`), then rebuild **the same example** in PyTorch using only <span class="in">`nn.Sequential`</span> + sigmoid + <span class="in">`BCELoss`</span>.</span>
-<span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a><span class="fu"># Project (separate)</span></span>
-<span id="cb1-30"><a href="#cb1-30" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-31"><a href="#cb1-31" aria-hidden="true" tabindex="-1"></a><span class="co">[</span><span class="ot">Project 1 week 1</span><span class="co">](../stepping-stones/project-1-week-01.qmd)</span> uses the wildfire table. That stone uses logits + <span class="in">`BCEWithLogitsLoss`</span> (same logistic model, different wrapper).</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
+<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a>Review the four steps of supervised learning (§1.3) for logistic regression, with the math in the notebook. Fit one 2-D example the DATA 322 way (<span class="in">`sklearn.linear_model.LinearRegression`</span> / <span class="in">`LogisticRegression`</span> and <span class="in">`statsmodels`</span> <span class="in">`Logit`</span>), then rebuild the same example in PyTorch using <span class="in">`nn.Sequential`</span> + sigmoid + <span class="in">`BCELoss`</span>.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
 </div></div></div></div></div>
 </div> <!-- /content -->
 
